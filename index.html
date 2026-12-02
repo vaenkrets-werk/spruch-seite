@@ -3,9 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vorlage</title>
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>Spruch</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="assets/app.js"></script>
 </head>
 <body>
-<p>Vorlage</p>
+<main>
+<figure>
+<blockquote id="quote-text" class="quote"></blockquote>
+<figcaption id="quote-source" class="source"></figcaption>
+</figure>
+<p id="hint" class="hint" hidden></p>
+<noscript><p class="hint">Für diese Seite wird JavaScript benötigt, um einen Spruch anzuzeigen.</p></noscript>
+</main>
 </body>
 </html>
