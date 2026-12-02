@@ -1,0 +1,26 @@
+// Spruchsammlung: gemeinfrei (Urheber vor 1956 gestorben) oder selbst formuliert ("Vänkrets").
+// Nur Klartext, kein HTML.
+export const QUOTES = [
+  { text: "Der Starke ist am mächtigsten allein.", source: "Friedrich Schiller, Wilhelm Tell (1804), 1. Aufzug" },
+  { text: "Früh übt sich, was ein Meister werden will.", source: "Friedrich Schiller, Wilhelm Tell (1804), 3. Aufzug" },
+  { text: "Die Axt im Haus erspart den Zimmermann.", source: "Friedrich Schiller, Wilhelm Tell (1804), 3. Aufzug" },
+  { text: "Durch diese hohle Gasse muss er kommen.", source: "Friedrich Schiller, Wilhelm Tell (1804), 4. Aufzug" },
+  { text: "Grau, teurer Freund, ist alle Theorie, und grün des Lebens goldner Baum.", source: "Johann Wolfgang von Goethe, Faust I (Studierzimmer)" },
+  { text: "Es irrt der Mensch, solang er strebt.", source: "Johann Wolfgang von Goethe, Faust I (Prolog im Himmel)" },
+  { text: "Zwei Seelen wohnen, ach! in meiner Brust.", source: "Johann Wolfgang von Goethe, Faust I (Vor dem Tor)" },
+  { text: "Das also war des Pudels Kern!", source: "Johann Wolfgang von Goethe, Faust I (Studierzimmer)" },
+  { text: "Habe Mut, dich deines eigenen Verstandes zu bedienen!", source: "Immanuel Kant, Beantwortung der Frage: Was ist Aufklärung? (1784)" },
+  { text: "Du musst dein Leben ändern.", source: "Rainer Maria Rilke, Archaïscher Torso Apollos (1908)" },
+  { text: "Ein guter Anfang ist ein halber Weg, aber erst der zweite Schritt macht ihn zu einem.", source: "Vänkrets" },
+  { text: "Wer zuhört, hat schon die halbe Antwort in der Tasche.", source: "Vänkrets" },
+  { text: "Ruhe ist keine Pause vom Leben, sondern ein Teil davon.", source: "Vänkrets" },
+  { text: "Auch der längste Abend beginnt mit einer einzigen Kerze.", source: "Vänkrets" },
+  { text: "Was du heute leise tust, wird morgen laut gefragt.", source: "Vänkrets" },
+  { text: "Neugier ist der Mut, nicht zu wissen und trotzdem zu fragen.", source: "Vänkrets" },
+  { text: "Ein Werkzeug wird scharf durch Gebrauch, ein Gedanke durch Widerspruch.", source: "Vänkrets" },
+  { text: "Wer alles erklärt, lässt dem anderen nichts zu entdecken.", source: "Vänkrets" },
+  { text: "Im Dunkeln sieht man die Sterne, im Licht nur die Lampe.", source: "Vänkrets" },
+  { text: "Geduld ist kein Warten, sondern Arbeiten ohne Eile.", source: "Vänkrets" },
+  { text: "Ein ehrliches Nein trägt weiter als ein höfliches Vielleicht.", source: "Vänkrets" },
+  { text: "Jede Werkstatt riecht nach dem, was man dort liebt.", source: "Vänkrets" },
+];
